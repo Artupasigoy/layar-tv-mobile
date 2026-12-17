@@ -1,0 +1,99 @@
+<resources>
+    <string name="app_name">Layar TV</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_media">Media</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="nav_live_display">Live Display</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Studio Layar TV</string>
+    <string name="dashboard_subtitle">Kontrol dan pratinjau signage digital</string>
+    <string name="stat_total_media">Total Media</string>
+    <string name="stat_active_media">Media Aktif</string>
+    <string name="stat_digital_clock">Jam Digital</string>
+    <string name="stat_brand_logo">Logo</string>
+    <string name="unit_files">%d File</string>
+    <string name="unit_playing">%d Tayang</string>
+    <string name="status_active">Aktif</string>
+    <string name="status_inactive">Non-Aktif</string>
+    <string name="status_installed">Terpasang</string>
+    <string name="status_default">Default</string>
+    <string name="live_preview_title">Live Preview</string>
+    <string name="live_preview_subtitle">Tampilan layar signage saat ini.</string>
+    <string name="open_fullscreen">Buka Layar Penuh</string>
+    <string name="audio_muted">Muted</string>
+    <string name="audio_on">Suara</string>
+    <string name="audio_playing_muted">AUDIO PLAYING (MUTED)</string>
+
+    <!-- Media Manager -->
+    <string name="media_upload_title">Tambah Media Baru</string>
+    <string name="media_upload_subtitle">Tambahkan gambar atau video ke dalam playlist Anda.</string>
+    <string name="media_pick_button">Pilih Gambar atau Video</string>
+    <string name="media_formats_hint">MP4, WebM, JPG, PNG, WEBP</string>
+    <string name="media_playlist_title">Daftar Playlist</string>
+    <string name="media_playlist_subtitle">Ketuk thumbnail untuk pratinjau layar.</string>
+    <string name="filter_all">Semua</string>
+    <string name="filter_active">Aktif</string>
+    <string name="filter_inactive">Non-Aktif</string>
+    <string name="loading_media_title">Memuat daftar playlist...</string>
+    <string name="empty_media_title">Belum ada media</string>
+    <string name="empty_media_subtitle">Pilih gambar atau video dari galeri untuk mulai menayangkan konten di Layar TV.</string>
+    <string name="empty_filtered_active_title">Tidak ada media berstatus aktif</string>
+    <string name="empty_filtered_active_subtitle">Aktifkan salah satu item pada tab Semua agar tampil di layar.</string>
+    <string name="empty_filtered_inactive_title">Tidak ada media berstatus non-aktif</string>
+    <string name="empty_filtered_inactive_subtitle">Semua media dalam playlist Anda saat ini sedang tayang.</string>
+    <string name="delete_dialog_title">Hapus Media?</string>
+    <string name="delete_dialog_body">Apakah Anda yakin ingin menghapus media ini secara permanen? Tindakan ini tidak dapat dibatalkan.</string>
+    <string name="delete_confirm">Ya, Hapus</string>
+    <string name="cancel">Batal</string>
+    <string name="preview_media_title">Preview Media</string>
+    <string name="close">Tutup</string>
+    <string name="move_up">Naik</string>
+    <string name="move_down">Turun</string>
+    <string name="delete">Hapus</string>
+    <string name="edit_title">Ubah Judul</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Pengaturan Layar</string>
+    <string name="settings_subtitle">Sesuaikan tampilan signage TV dan profil admin Anda.</string>
+    <string name="logo_branding_label">Logo Branding</string>
+    <string name="no_logo">Tanpa Logo</string>
+    <string name="pick_logo">Pilih Logo</string>
+    <string name="delete_logo">Hapus Logo</string>
+    <string name="logo_hint">Format: PNG, JPG, WEBP. Tampil di pojok kiri atas layar.</string>
+    <string name="clock_toggle_title">Jam Digital</string>
+    <string name="clock_toggle_subtitle">Tampilkan waktu dan tanggal di pojok layar</string>
+    <string name="ken_burns_title">Efek Zoom Gambar</string>
+    <string name="ken_burns_subtitle">Gerakan zoom perlahan saat menampilkan gambar</string>
+    <string name="image_duration_label">Durasi Ganti Gambar (Detik)</string>
+    <string name="image_duration_hint">Minimal 3 detik sebelum gambar berganti ke item berikutnya.</string>
+    <string name="save_settings">Simpan Pengaturan</string>
+    <string name="saved_confirmation">Tersimpan</string>
+    <string name="profile_section_title">Profil Admin dan Perangkat</string>
+    <string name="profile_name_label">Nama Pengelola</string>
+    <string name="profile_email_label">Email</string>
+    <string name="screen_name_label">Nama Layar TV</string>
+
+    <!-- Signage Display -->
+    <string name="tap_to_start">KETUK UNTUK MEMULAI</string>
+    <string name="tap_to_start_subtitle">Diperlukan interaksi untuk mengaktifkan pemutaran penuh dan suara</string>
+    <string name="exit_display">Keluar</string>
+    <string name="no_active_playlist">Tidak ada media aktif dalam playlist</string>
+    <string name="no_active_playlist_hint">Aktifkan atau tambahkan media di menu Media Manager.</string>
+
+    <!-- Splash, Login & Logout -->
+    <string name="splash_tagline">Studio Digital Signage</string>
+    <string name="splash_loading">Menyiapkan studio siaran...</string>
+    <string name="login_title">Masuk ke Studio</string>
+    <string name="login_subtitle">Masuk dengan akun pengelola untuk mengatur Layar TV Anda.</string>
+    <string name="password_label">Kata Sandi</string>
+    <string name="remember_me_label">Ingat saya</string>
+    <string name="login_button">Masuk</string>
+    <string name="default_account_hint">Kredensial mock: admin@layartv.id / admin123</string>
+    <string name="logout_button">Keluar (Logout)</string>
+    <string name="logout_dialog_title">Keluar dari Akun?</string>
+    <string name="logout_dialog_body">Anda perlu masuk kembali untuk mengelola playlist dan pengaturan layar.</string>
+    <string name="logout_confirm">Ya, Keluar</string>
+</resources>

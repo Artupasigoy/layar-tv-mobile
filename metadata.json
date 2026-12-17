@@ -1,0 +1,6 @@
+{
+  "name": "Layar TV",
+  "description": "Digital signage and TV playlist display controller built with Kotlin and Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
